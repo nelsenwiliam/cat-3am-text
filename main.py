@@ -1,3 +1,5 @@
+"""Write the cat's 3 a.m. text to the entry file."""
+
 import os
 
 TEXT = (
